@@ -2,15 +2,15 @@
 
 #Melodic Bank
 
-- PIANO
-         000 - Acoustic Grand Piano : Salamander Grand Piano, designed by Jeff Learman
-         001 - Bright Acoustic Piano
-         002 - Electric Grand Piano
-         003 - Honky-tonk Piano
-         004 - Electric Piano 1 : jRhodes by Jeff Learman
-         005 - Electric Piano 2
-         006 - Harpsichord
-         007 - Clavinet
+##PIANO
+- 000 - Acoustic Grand Piano : Salamander Grand Piano, designed by Jeff Learman
+- 001 - Bright Acoustic Piano
+- 002 - Electric Grand Piano
+- 003 - Honky-tonk Piano
+- 004 - Electric Piano 1 : jRhodes by Jeff Learman
+- 005 - Electric Piano 2
+- 006 - Harpsichord
+- 007 - Clavinet
 
 - CHROMATIC PERCUSSION
          008 - Celesta

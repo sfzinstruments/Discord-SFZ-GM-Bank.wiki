@@ -1,4 +1,4 @@
-**Used samples, contributors and availability status of the instruments**
+**Used samples, contributors and filled status of the instruments**
 
 # Melodic Bank
 

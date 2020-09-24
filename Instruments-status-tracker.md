@@ -57,8 +57,8 @@
 - 041 - Viola
 - 042 - Cello
 - 043 - Contrabass
-- 044 - Tremolo Strings
-- 045 - Pizzicato Strings
+- 044 - Tremolo Strings : VSCO TremStr by Sam Gossner
+- 045 - Pizzicato Strings : VSCO PizzStr by Sam Gossner
 - 046 - Orchestral Harp
 - 047 - Timpani
 

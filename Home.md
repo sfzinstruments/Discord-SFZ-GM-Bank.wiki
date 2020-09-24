@@ -2,9 +2,9 @@ Welcome to the Discord-SFZ-GM-Bank wiki!
 
 This will be the place to document all necessary things for the Discord SFZ GM Bank.
 
-# GM Level 1 and Level 2 patches:
+# GM Patches:
 
-| prog | GM1 | bank | GM2 | Source | Status |
+| prog | GM level 1 | bank | GM level 2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
 | 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | Salamander | Mapped
 |   |                      | 1 | Wide Acoustic Grand | |

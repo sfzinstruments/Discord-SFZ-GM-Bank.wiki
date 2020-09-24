@@ -1,8 +1,8 @@
 Welcome to the Discord-SFZ-GM-Bank wiki!
 
-This will be the place to documented all necessary things for the Discord SFZ GM Bank.
+This will be the place to document all necessary things for the Discord SFZ GM Bank.
 
-GM Level 1, from https://soundprogramming.net/file-formats/general-midi-instrument-list/
+# GM Level 1 and Level 2 patches:
 
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |

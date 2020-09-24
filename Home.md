@@ -9,9 +9,9 @@ This will be the place to document all necessary things for the Discord SFZ GM B
 | 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | Salamander | Mapped
 |   |                      | 1 | Wide Acoustic Grand | |
 |   |                      | 2 | Dark Acoustic Grand | |
-| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Steinway B | Mapped
+| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Yamaha Upright | Jeff to map
 |   |                       | 1 | Wide Bright Acoustic | |
-| 3 | Electric Grand Piano | 0 | Electric Grand Piano | |
+| 3 | Electric Grand Piano | 0 | Electric Grand Piano | GSullivan? |
 |   |                      | 1 | Wide Electric Grand | |
 | 4 | Honky-tonk Piano | 0 | Honky-tonk Piano | FreePat? |
 |   |                  | 1 | Wide Honky-tonk | |

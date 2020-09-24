@@ -100,56 +100,78 @@ Bass:
 | ---  | --- | ---  | --- | ---    | --- |
 | 33 | Acoustic Bass | 0 | Acoustic Bass | |
 | 34 | Electric Bass (finger) | 0 | Fingered Bass | |
-| 34 |                        | 1 | Fingered Slap | |
+|    |                        | 1 | Fingered Slap | |
 | 35 | Electric Bass (pick) | 0 | Picked Bass | |
 | 36 | Fretless Bass | 0 | Fretless Bass | |
 | 37 | Slap Bass 1 | 0 | Slap Bass 1 | |
 | 38 | Slap Bass 2 | 0 | Slap Bass 2 | |
 | 39 | Synth Bass 1 | 0 | Synth Bass 1 | |
-| 39 |              | 1 | Synth Bass 101 | |
-| 39 |              | 2 | Synth Bass 3 | |
-| 39 |              | 3 | Clavi Bass | |
-| 39 |              | 4 | Hammer | |
+|    |              | 1 | Synth Bass 101 | |
+|    |              | 2 | Synth Bass 3 | |
+|    |              | 3 | Clavi Bass | |
+|    |              | 4 | Hammer | |
 | 40 | Synth Bass 2 | 0 | Synth Bass 2 | |
-| 40 |              | 0 | Synth Bass 4 | |
-| 40 |              | 0 | Rubber Bass | |
-| 40 |              | 0 | Attack Pulse | |
+|    |              | 0 | Synth Bass 4 | |
+|    |              | 0 | Rubber Bass | |
+|    |              | 0 | Attack Pulse | |
 
-Strings:
+Strings (GM2: Orchestro Solo)
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 41 | Violin
-| 42 | Viola
-| 43 | Cello
-| 44 | Contrabass
-| 45 | Tremolo Strings
-| 46 | Pizzicato Strings
-| 47 | Orchestral Harp
-| 48 | Timpani
+| 41 | Violin | 0 | Violin
+|    |        | 1 | Slow Violin
+| 42 | Viola | 0 | Viola
+| 43 | Cello | 0 | Cello
+| 44 | Contrabass | 0 | Contrabass
+| 45 | Tremolo Strings | 0 | Tremolo Strings
+| 46 | Pizzicato Strings | 0 | Pizzicato Strings
+| 47 | Orchestral Harp | 0 | Harp
+|    |                 | 1 | Yan Qin
+| 48 | Timpani | 0 | Timpani
 
-Strings (continued):
+Strings (continued) (GM2: Orchestra Ensemble):
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 49 | String Ensemble 1
-| 50 | String Ensemble 2
-| 51 | Synth Strings 1
-| 52 | Synth Strings 2
-| 53 | Choir Aahs
-| 54 | Voice Oohs
-| 55 | Synth Voice
-| 56 | Orchestra Hit
+| 49 | String Ensemble 1 | 0 | String Ensemble
+|    |                   | 1 | Orchestra Strings
+|    |                   | 2 | 60's Strings
+| 50 | String Ensemble 2 | 0 | Slow String Ensemble
+| 51 | Synth Strings 1 | 0 | Synth Strings 1
+|    |                 | 1 | Synth Strings 3
+| 52 | Synth Strings 2 | 0 | Synth Strings 2
+| 53 | Choir Aahs | 0 | Choir Aahs
+|    |            | 1 | Choir Aahs 2
+| 54 | Voice Oohs | 0 | Voice Oohs
+|    |            | 1 | Humming
+| 55 | Synth Voice | 0 | Synth Voice
+|    |             | 1 | Analog Voice
+| 56 | Orchestra Hit | 0 | Orchestra Hit
+|    |               | 1 | Bass Hit
+|    |               | 2 | 6th Hit
+|    |               | 3 | Euro Hit
 
 Brass:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 57 | Trumpet
-| 58 | Trombone
-| 59 | Tuba
-| 60 | Muted Trumpet
-| 61 | French Horn
-| 62 | Brass Section
-| 63 | Synth Brass 1
-| 64 | Synth Brass 2
+| 57 | Trumpet | 0 | Trumpet
+|    |         | 1 | Dark Trumpet
+| 58 | Trombone | 0 | Trombone
+|    |          | 1 | Trombone 2
+|    |          | 2 | Bright Trombone
+| 59 | Tuba | 0 | Tuba
+| 60 | Muted Trumpet | 0 | Muted Trumpet
+|    |               | 0 | Muted Trumpet 2
+| 61 | French Horn | 0 | French Horns
+|    |             | 0 | French Horn 2
+| 62 | Brass Section | 0 | Brass Section
+|    |               | 1 | Brass Section 2
+| 63 | Synth Brass 1 | 0 | Synth Brass 1
+|    |               | 1 | Synth Brass 3
+|    |               | 2 | Analog Brass 1
+|    |               | 3 | Jump Brass
+| 64 | Synth Brass 2 | 0 | Synth Brass 2
+|    |               | 1 | Synth Brass 4
+|    |               | 2 | Analog Brass 2
 
 Reed:
 | prog | GM1 | bank | GM2 | Source | Status |

@@ -219,60 +219,105 @@ Synth Lead:
 Synth Pad:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 89 | Pad 1 (new age)
-| 90 | Pad 2 (warm)
-| 91 | Pad 3 (polysynth)
-| 92 | Pad 4 (choir)
-| 93 | Pad 5 (bowed)
-| 94 | Pad 6 (metallic)
-| 95 | Pad 7 (halo)
-| 96 | Pad 8 (sweep)
+| 89 | Pad 1 (new age) | 0 | Fantasia Pad
+| 90 | Pad 2 (warm) | 0 | Warm Pad
+|    |              | 1 | Sine Pad
+| 91 | Pad 3 (polysynth) | 0 |  Polysynth Pad
+| 92 | Pad 4 (choir) | 0 | Space Voice Pad
+|    |               | 0 | Itopia
+| 93 | Pad 5 (bowed) | 0 | Bowed Glass Pad
+| 94 | Pad 6 (metallic) | 0 | Metal Pad
+| 95 | Pad 7 (halo) | 0 | Halo Pad
+| 96 | Pad 8 (sweep) | 0 | Sweep Pad
 
 Synth Effects:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 97 | FX 1 (rain)
-| 98 | FX 2 (soundtrack)
-| 99 | FX 3 (crystal)
-| 100 | FX 4 (atmosphere)
-| 101 | FX 5 (brightness)
-| 102 | FX 6 (goblins)
-| 103 | FX 7 (echoes)
-| 104 | FX 8 (sci-fi)
+| 97 | FX 1 (rain) | 0 | Ice Rain
+| 98 | FX 2 (soundtrack) | 0 | Soundtrack
+| 99 | FX 3 (crystal) | 0 | Crystal
+|    |                | 1 | Synth Mallet
+| 100 | FX 4 (atmosphere) | 0 | Atmosphere
+| 101 | FX 5 (brightness) | 0 | Brightness
+| 102 | FX 6 (goblins) | 0 | Goblin
+| 103 | FX 7 (echoes) | 0 | Echo Drops
+|     |               | 1 | Echo Bell
+|     |               | 2 | Echo Pan
+| 104 | FX 8 (sci-fi) | 0 | Star Theme
 
 Ethnic:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 105 | Sitar
-| 106 | Banjo
-| 107 | Shamisen
-| 108 | Koto
-| 109 | Kalimba
-| 110 | Bag pipe
-| 111 | Fiddle
-| 112 | Shanai
+| 105 | Sitar | 0 | Sitar
+|     |       | 1 | Sitar 2
+| 106 | Banjo | 0 | Banjo
+| 107 | Shamisen | 0 | Shamisen
+| 108 | Koto | 0 | Koto
+|     |      | 1 | Taisho Koto
+| 109 | Kalimba | 0 | 
+| 110 | Bag pipe | 0 | Bagpipe
+| 111 | Fiddle | 0 | Fiddle
+| 112 | Shanai | 0 | Shanai
 
 Percussive:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 113 | Tinkle Bell
-| 114 | Agogo
-| 115 | Steel Drums
-| 116 | Woodblock
-| 117 | Taiko Drum
-| 118 | Melodic Tom
-| 119 | Synth Drum
+| 113 | Tinkle Bell | 0 | Tinkle Bell
+| 114 | Agogo | 0 | Agogo
+| 115 | Steel Drums | 0 | Steel Drums 
+| 116 | Woodblock | 0 | Woodblock
+|     |           | 1 | Castinets
+| 117 | Taiko Drum | 0 | Taiko
+|     |            | 1 | Concert Bass Drum
+| 118 | Melodic Tom | 0 |  Melodic Tom 1
+|     |             | 1 |  Melodic Tom 2
+| 119 | Synth Drum | 0 | Synth Drum
+|     |            | 0 | 808 Tom
+|     |            | 0 | Electric Percussion
+| 120 | Reverse Cymbal | 0 | Reverse Cymbal
 
 Sound effects:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 120 | Reverse Cymbal
-| 121 | Guitar Fret Noise
-| 122 | Breath Noise
-| 123 | Seashore
-| 124 | Bird Tweet
-| 125 | Telephone Ring
-| 126 | Helicopter
-| 127 | Applause
-| 128 | Gunshot
+| 121 | Guitar Fret Noise | 0 | Guitar Fret Noise
+|     |                   | 1 | Guitar Cut Noise
+|     |                   | 2 | String Slap
+| 122 | Breath Noise | 0 | Breath Noise
+|     |              | 1 | Flute Key Click
+| 123 | Seashore | 0 | Seashore
+|     |          | 1 | Rain
+|     |          | 2 | Thunder
+|     |          | 3 | Wind
+|     |          | 4 | Stream
+|     |          | 5 | Bubble
+| 124 | Bird Tweet | 0 | Bird
+|     |            | 0 | Dog
+|     |            | 0 | Horse-Gallop
+|     |            | 0 | Bird 2
+| 125 | Telephone Ring | 0 | Telephone 1
+|     |                | 0 | Telephone 2
+|     |                | 0 | Door Creaking
+|     |                | 0 | Door Closing
+|     |                | 0 | Scratch
+|     |                | 0 | Wind Chimes
+| 126 | Helicopter | 0 | Helicopter
+|     |            | 0 | Car-Engine
+|     |            | 0 | Car-Stop
+|     |            | 0 | Car-Pass
+|     |            | 0 | Car-Crash
+|     |            | 0 | Siren
+|     |            | 0 | Train
+|     |            | 0 | Jetplane
+|     |            | 0 | Starship
+|     |            | 0 | Burst Noise
+| 127 | Applause | 0 | Applause
+|     |          | 0 | Laughing
+|     |          | 0 | Screaming
+|     |          | 0 | Punch
+|     |          | 0 | Heart Beat
+|     |          | 0 | Footsteps
+| 128 | Gunshot | 0 | Gun Shot
+|     |         | 0 | Machine Gun
+|     |         | 0 | Lasergun
+|     |         | 0 | Explosion
 

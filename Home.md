@@ -6,19 +6,19 @@ GM Level 1, from https://soundprogramming.net/file-formats/general-midi-instrume
 
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | |
+| 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | Salamander | Mapped
 |   |                      | 1 | Wide Acoustic Grand | |
 |   |                      | 2 | Dark Acoustic Grand | |
-| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | |
+| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Steinway B | Mapped
 |   |                       | 1 | Wide Bright Acoustic | |
 | 3 | Electric Grand Piano | 0 | Electric Grand Piano | |
 |   |                      | 1 | Wide Electric Grand | |
-| 4 | Honky-tonk Piano | 0 | Honky-tonk Piano | |
+| 4 | Honky-tonk Piano | 0 | Honky-tonk Piano | FreePat? |
 |   |                  | 1 | Wide Honky-tonk | |
-| 5 | Electric Piano 1 | 0 | Rhodes Piano | |
+| 5 | Electric Piano 1 | 0 | Rhodes Piano | Jeff | Recorded, mapped
 |   |                  | 1 | Detuned Electric Piano 1 | |
 |   |                  | 2 | Electric Piano 1 Variation | |
-|   |                  | 3 | 60's Electric Piano | |
+|   |                  | 3 | 60's Electric Piano | GSullivan? | Wurlitzer!
 | 6 | Electric Piano 2 | 0 | Chorused Electric Piano | |
 |   |                  | 1 | Detuned Electric Piano 2 | |
 |   |                  | 2 | Electric Piano 2 Variation | |
@@ -58,14 +58,30 @@ Organ:
 Guitar:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 25 | Acoustic Guitar (nylon)
-| 26 | Acoustic Guitar (steel)
-| 27 | Electric Guitar (jazz)
-| 28 | Electric Guitar (clean)
-| 29 | Electric Guitar (muted)
-| 30 | Overdriven Guitar
-| 31 | Distortion Guitar
-| 32 | Guitar harmonics
+| 25 | Acoustic Guitar (nylon) | 0 | Nylon-String Guitar | FreePats? | |
+| 25 |                         | 1 | Ukulele | | |
+| 25 |                         | 2 | Open Nylon Guitar | | |
+| 25 |                         | 3 | Nylon Guitar 2 | | |
+| 26 | Acoustic Guitar (steel) | 0 | Steel-String Guitar | Jeff Martin HD28 | Recorded, mapped |
+| 26 |                         | 1 | 12-string Guitar | | |
+| 26 |                         | 2 | Mandolin | | |
+| 26 |                         | 3 | Steel + Body | | huh? |
+| 27 | Electric Guitar (jazz) | 0 | Jazz Guitar |
+| 27 |                        | 1 | Hawaiian Guitar |
+| 28 | Electric Guitar (clean) | 0 | Clean Electric Guitar | DSmolken | Mapped, needs amping
+| 28 |                         | 1 | Chorus Guitar | | 
+| 28 |                         | 2 | Mid Tone Guitar | | 
+| 29 | Electric Guitar (muted) | 0 | Muted Electric Guitar | |
+| 29 |                         | 1 | Funk Guitar | |
+| 29 |                         | 2 | Funk Guitar 2 | |
+| 29 |                         | 3 | Jazz Man | |
+| 30 | Overdriven Guitar | 0 | Overdriven Guitar | 
+| 30 |                   | 1 | Guitar Pinch | 
+| 31 | Distortion Guitar | 0 | Distortion Guitar |
+| 31 |                   | 1 | Feedback Guitar |
+| 31 |                   | 2 | Rhythm Distortion Guitar |
+| 32 | Guitar harmonics | 0 | Guitar Harmonics |
+| 32 |                  | 1 | Guitar feedback |
 
 Bass:
 | prog | GM1 | bank | GM2 | Source | Status |

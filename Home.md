@@ -38,32 +38,32 @@ Chromatic Percussion:
 | 10 | Glockenspiel | 0 | Glockenspiel |
 | 11 | Music Box | 0 | Music Box |
 | 12 | Vibraphone | 0 | Vibraphone |
-| 12 |            | 1 | Wet Vibraphone |
+|    |            | 1 | Wet Vibraphone |
 | 13 | Marimba | 0 | Marimba |
-| 13 |         | 1 | Wide Marimba |
+|    |         | 1 | Wide Marimba |
 | 14 | Xylophone | 0 | Xylophone |
 | 15 | Tubular Bells | 0 | Tubular Bell |
-| 15 |               | 1 | Church Bell |
-| 15 |               | 2 | Carillon |
+|    |               | 1 | Church Bell |
+|    |               | 2 | Carillon |
 | 16 | Dulcimer | 0 | Dulcimer/Santur |
 
 Organ:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
 | 17 | Drawbar Organ | 0 | Drawbar Organ |
-| 17 |               | 1 | Detuned Organ |
-| 17 |               | 2 | 60's Organ | | Transister organ?
-| 17 |               | 3 | Organ 4 |
+|    |               | 1 | Detuned Organ |
+|    |               | 2 | 60's Organ | | Transister organ?
+|    |               | 3 | Organ 4 |
 | 18 | Percussive Organ  | 0 | Percussive B3 Organ | FreePat | |
-| 18 |                   | 2 | Detuned Organ2 | | |
-| 18 |                   | 3 | Organ  5 | | |
+|    |                   | 2 | Detuned Organ2 | | |
+|    |                   | 3 | Organ  5 | | |
 | 19 | Rock Organ | 0 | Rock Organ | |
 | 20 | Church Organ | 0 | Church Organ | |
-| 20 |              | 1 | Church Organ 2 | |
-| 20 |              | 2 | Church Organ 3 | |
+|    |              | 1 | Church Organ 2 | |
+|    |              | 2 | Church Organ 3 | |
 | 21 | Reed Organ | 0 | Reed Organ | |
 | 22 | Accordion | 0 | French Accordion  | |
-| 22 |           | 1 | Italian Accordion  | |
+|    |           | 1 | Italian Accordion  | |
 | 23 | Harmonica | 0 | Harmonica | |
 | 24 | Tango Accordion | 0 | Bandoneon | |
 
@@ -71,29 +71,29 @@ Guitar:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
 | 25 | Acoustic Guitar (nylon) | 0 | Nylon-String Guitar | FreePats? | |
-| 25 |                         | 1 | Ukulele | | |
-| 25 |                         | 2 | Open Nylon Guitar | | |
-| 25 |                         | 3 | Nylon Guitar 2 | | |
+|    |                         | 1 | Ukulele | | |
+|    |                         | 2 | Open Nylon Guitar | | |
+|    |                         | 3 | Nylon Guitar 2 | | |
 | 26 | Acoustic Guitar (steel) | 0 | Steel-String Guitar | Jeff Martin HD28 | Recorded, mapped |
-| 26 |                         | 1 | 12-string Guitar | | |
-| 26 |                         | 2 | Mandolin | | |
-| 26 |                         | 3 | Steel + Body | | huh? |
+|    |                         | 1 | 12-string Guitar | | |
+|    |                         | 2 | Mandolin | | |
+|    |                         | 3 | Steel + Body | | huh? |
 | 27 | Electric Guitar (jazz) | 0 | Jazz Guitar |
-| 27 |                        | 1 | Hawaiian Guitar |
+|    |                        | 1 | Hawaiian Guitar |
 | 28 | Electric Guitar (clean) | 0 | Clean Electric Guitar | DSmolken | Mapped, needs amping
-| 28 |                         | 1 | Chorus Guitar | | 
-| 28 |                         | 2 | Mid Tone Guitar | | 
+|    |                         | 1 | Chorus Guitar | | 
+|    |                         | 2 | Mid Tone Guitar | | 
 | 29 | Electric Guitar (muted) | 0 | Muted Electric Guitar | |
-| 29 |                         | 1 | Funk Guitar | |
-| 29 |                         | 2 | Funk Guitar 2 | |
-| 29 |                         | 3 | Jazz Man | |
+|    |                         | 1 | Funk Guitar | |
+|    |                         | 2 | Funk Guitar 2 | |
+|    |                         | 3 | Jazz Man | |
 | 30 | Overdriven Guitar | 0 | Overdriven Guitar | 
-| 30 |                   | 1 | Guitar Pinch | 
+|    |                   | 1 | Guitar Pinch | 
 | 31 | Distortion Guitar | 0 | Distortion Guitar |
-| 31 |                   | 1 | Feedback Guitar |
-| 31 |                   | 2 | Rhythm Distortion Guitar |
+|    |                   | 1 | Feedback Guitar |
+|    |                   | 2 | Rhythm Distortion Guitar |
 | 32 | Guitar harmonics | 0 | Guitar Harmonics |
-| 32 |                  | 1 | Guitar feedback |
+|    |                  | 1 | Guitar feedback |
 
 Bass:
 | prog | GM1 | bank | GM2 | Source | Status |

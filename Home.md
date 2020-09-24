@@ -34,26 +34,38 @@ This will be the place to document all necessary things for the Discord SFZ GM B
 Chromatic Percussion:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 9 | Celesta
-| 10 | Glockenspiel
-| 11 | Music Box
-| 12 | Vibraphone
-| 13 | Marimba
-| 14 | Xylophone
-| 15 | Tubular Bells
-| 16 | Dulcimer
+| 9 | Celesta | 0 | Celesta |
+| 10 | Glockenspiel | 0 | Glockenspiel |
+| 11 | Music Box | 0 | Music Box |
+| 12 | Vibraphone | 0 | Vibraphone |
+| 12 |            | 1 | Wet Vibraphone |
+| 13 | Marimba | 0 | Marimba |
+| 13 |         | 1 | Wide Marimba |
+| 14 | Xylophone | 0 | Xylophone |
+| 15 | Tubular Bells | 0 | Tubular Bell |
+| 15 |               | 1 | Church Bell |
+| 15 |               | 2 | Carillon |
+| 16 | Dulcimer | 0 | Dulcimer/Santur |
 
 Organ:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 17 | Drawbar Organ
-| 18 | Percussive Organ
-| 19 | Rock Organ
-| 20 | Church Organ
-| 21 | Reed Organ
-| 22 | Accordion
-| 23 | Harmonica
-| 24 | Tango Accordion
+| 17 | Drawbar Organ | 0 | Drawbar Organ |
+| 17 |               | 1 | Detuned Organ |
+| 17 |               | 2 | 60's Organ | | Transister organ?
+| 17 |               | 3 | Organ 4 |
+| 18 | Percussive Organ  | 0 | Percussive B3 Organ | FreePat | |
+| 18 |                   | 2 | Detuned Organ2 | | |
+| 18 |                   | 3 | Organ  5 | | |
+| 19 | Rock Organ | 0 | Rock Organ | |
+| 20 | Church Organ | 0 | Church Organ | |
+| 20 |              | 1 | Church Organ 2 | |
+| 20 |              | 2 | Church Organ 3 | |
+| 21 | Reed Organ | 0 | Reed Organ | |
+| 22 | Accordion | 0 | French Accordion  | |
+| 22 |           | 1 | Italian Accordion  | |
+| 23 | Harmonica | 0 | Harmonica | |
+| 24 | Tango Accordion | 0 | Bandoneon | |
 
 Guitar:
 | prog | GM1 | bank | GM2 | Source | Status |
@@ -86,14 +98,22 @@ Guitar:
 Bass:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 33 | Acoustic Bass
-| 34 | Electric Bass (finger)
-| 35 | Electric Bass (pick)
-| 36 | Fretless Bass
-| 37 | Slap Bass 1
-| 38 | Slap Bass 2
-| 39 | Synth Bass 1
-| 40 | Synth Bass 2
+| 33 | Acoustic Bass | 0 | Acoustic Bass | |
+| 34 | Electric Bass (finger) | 0 | Fingered Bass | |
+| 34 |                        | 1 | Fingered Slap | |
+| 35 | Electric Bass (pick) | 0 | Picked Bass | |
+| 36 | Fretless Bass | 0 | Fretless Bass | |
+| 37 | Slap Bass 1 | 0 | Slap Bass 1 | |
+| 38 | Slap Bass 2 | 0 | Slap Bass 2 | |
+| 39 | Synth Bass 1 | 0 | Synth Bass 1 | |
+| 39 |              | 1 | Synth Bass 101 | |
+| 39 |              | 2 | Synth Bass 3 | |
+| 39 |              | 3 | Clavi Bass | |
+| 39 |              | 4 | Hammer | |
+| 40 | Synth Bass 2 | 0 | Synth Bass 2 | |
+| 40 |              | 0 | Synth Bass 4 | |
+| 40 |              | 0 | Rubber Bass | |
+| 40 |              | 0 | Attack Pulse | |
 
 Strings:
 | prog | GM1 | bank | GM2 | Source | Status |

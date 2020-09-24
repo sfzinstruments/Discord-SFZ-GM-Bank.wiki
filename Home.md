@@ -176,38 +176,45 @@ Brass:
 Reed:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 65 | Soprano Sax
-| 66 | Alto Sax
-| 67 | Tenor Sax
-| 68 | Baritone Sax
-| 69 | Oboe
-| 70 | English Horn
-| 71 | Bassoon
-| 72 | Clarinet
+| 65 | Soprano Sax | 0 | Soprano Sax
+| 66 | Alto Sax | 0 | Alto Sax
+| 67 | Tenor Sax | 0 | Tenor Sax
+| 68 | Baritone Sax | 0 | Baritone Sax
+| 69 | Oboe | 0 | Oboe
+| 70 | English Horn | 0 | English Horn
+| 71 | Bassoon | 0 | Bassoon
+| 72 | Clarinet | 0 | Clarinet
 
 Pipe:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 73 | Piccolo
-| 74 | Flute
-| 75 | Recorder
-| 76 | Pan Flute
-| 77 | Blown Bottle
-| 78 | Shakuhachi
-| 79 | Whistle
-| 80 | Ocarina
+| 73 | Piccolo  | 0 | Piccolo
+| 74 | Flute | 0 | Flute
+| 75 | Recorder | 0 | Recorder
+| 76 | Pan Flute | 0 | Pan Flute
+| 77 | Blown Bottle | 0 | Blown Bottle
+| 78 | Shakuhachi | 0 | Shakuhachi 
+| 79 | Whistle | 0 | Whistle
+| 80 | Ocarina | 0 | Ocarina
 
 Synth Lead:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 81 | Lead 1 (square)
-| 82 | Lead 2 (sawtooth)
-| 83 | Lead 3 (calliope)
-| 84 | Lead 4 (chiff)
-| 85 | Lead 5 (charang)
-| 86 | Lead 6 (voice)
-| 87 | Lead 7 (fifths)
-| 88 | Lead 8 (bass + lead)
+| 81 | Lead 1 (square) | 0 | Square Lead
+|    |                 | 1 | Square Wave
+|    |                 | 2 | Sine Wave
+| 82 | Lead 2 (sawtooth) | 0 | Saw Lead
+|    |                   | 1 | Saw Wave
+|    |                   | 2 | Doctor Solo
+|    |                   | 3 | Natural Lead
+| 83 | Lead 3 (calliope) | 0 | Synth Calliope
+| 84 | Lead 4 (chiff) | 0 | Chiffer Lead
+| 85 | Lead 5 (charang) | 0 | Charang
+|    |                  | 1 | Wire Lead
+| 86 | Lead 6 (voice) | 0 | Solo Synth Vox
+| 87 | Lead 7 (fifths) | 0 | 5th Saw Wave
+| 88 | Lead 8 (bass + lead) | 0 | Bass & Lead
+|    |                      | 1 | Delayed Lead
 
 Synth Pad:
 | prog | GM1 | bank | GM2 | Source | Status |

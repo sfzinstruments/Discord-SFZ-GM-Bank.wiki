@@ -177,8 +177,9 @@
 
 Drums and Percussion samples for the Percussive bank will be assembled from many different sources. The list here shows the WIP of the samples used and keep added :
 
-- Acoustic Kick, Snare and Toms set from NSA Custom Series Drumkit
-- Acoustic Hihats from Versilian Studios VCSL
-- Acoustic Cymbals from Erkan's free cymbals samples
+- Big Daddy Drums for Standard Kit
+- NSA Custom Series Drumkit Kick, Snare and Toms set : Room and Power Kit
+- Versilian Studios VCSL Hihats : Room and Power Kit
+- Erkan's free cymbals : Room and Power Kit
 
 ...

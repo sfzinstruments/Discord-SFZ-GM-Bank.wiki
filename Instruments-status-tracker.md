@@ -185,5 +185,6 @@ Drums and Percussion samples for the Percussive bank will be assembled from many
 - Erkan Paiste Ride : Room and Power
 - Big Daddy Drums, Crashes : Room and Power
 - Wilkinson Audio Naked Drums, China and Splash : Standard, Room and Power
-
+- Versilian Studios VCSL Claps, Cowbell and Vibraslap : Standard, Room and Power
+- Versilian Studios VSCO Tambourine : Standard, Room and Power
 ...

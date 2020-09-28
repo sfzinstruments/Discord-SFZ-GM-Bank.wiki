@@ -6,16 +6,16 @@ This will be the place to document all necessary things for the Discord SFZ GM B
 
 | prog | GM level 1 | bank | GM level 2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | Salamander | Mapped
+| 1 | Acoustic Grand Piano | 0 | Acoustic Grand Piano | Salamander | https://drive.google.com/file/d/1TUNeHuFwuCLclEkVQ2QDgjFN92jTXcvX/view?usp=sharing Might try looping again
 |   |                      | 1 | Wide Acoustic Grand | |
 |   |                      | 2 | Dark Acoustic Grand | |
-| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Yamaha Upright | Jeff to map
+| 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Yamaha Upright | https://drive.google.com/file/d/1_I5YD1qfRtvsWmsUKBdhRWUUsoo89thv/view?usp=sharing
 |   |                       | 1 | Wide Bright Acoustic | |
 | 3 | Electric Grand Piano | 0 | Electric Grand Piano | GSullivan? |
 |   |                      | 1 | Wide Electric Grand | |
 | 4 | Honky-tonk Piano | 0 | Honky-tonk Piano | FreePat? |
 |   |                  | 1 | Wide Honky-tonk | |
-| 5 | Electric Piano 1 | 0 | Rhodes Piano | Jeff | Recorded, mapped
+| 5 | Electric Piano 1 | 0 | Rhodes Piano | Jeff | https://drive.google.com/file/d/1SQ6MJtW2bY0h-rqQC9VNQfnNIEOc-MwY/view?usp=sharing (FLAC, need to provide WAV version)
 |   |                  | 1 | Detuned Electric Piano 1 | |
 |   |                  | 2 | Electric Piano 1 Variation | |
 |   |                  | 3 | 60's Electric Piano | GSullivan? | Wurlitzer!
@@ -52,7 +52,7 @@ Organ:
 | ---  | --- | ---  | --- | ---    | --- |
 | 17 | Drawbar Organ | 0 | Drawbar Organ |
 |    |               | 1 | Detuned Organ |
-|    |               | 2 | 60's Organ | | Transister organ?
+|    |               | 2 | 60's Organ | | Transistor organ?
 |    |               | 3 | Organ 4 |
 | 18 | Percussive Organ  | 0 | Percussive B3 Organ | FreePat | |
 |    |                   | 2 | Detuned Organ2 | | |
@@ -74,13 +74,13 @@ Guitar:
 |    |                         | 1 | Ukulele | | |
 |    |                         | 2 | Open Nylon Guitar | | |
 |    |                         | 3 | Nylon Guitar 2 | | |
-| 26 | Acoustic Guitar (steel) | 0 | Steel-String Guitar | Jeff Martin HD28 | Recorded, mapped |
+| 26 | Acoustic Guitar (steel) | 0 | Steel-String Guitar | Jeff Martin HD28 | https://drive.google.com/file/d/1U-GG3sZ1oAdatx6WssqfqtqKvWqpB6ZI/view?usp=sharing Demo: https://drive.google.com/file/d/14GV3fTZp60tiTq5aEwvwLB5Mgr2hjoYb/view?usp=sharing
 |    |                         | 1 | 12-string Guitar | | |
 |    |                         | 2 | Mandolin | | |
 |    |                         | 3 | Steel + Body | | huh? |
 | 27 | Electric Guitar (jazz) | 0 | Jazz Guitar |
 |    |                        | 1 | Hawaiian Guitar |
-| 28 | Electric Guitar (clean) | 0 | Clean Electric Guitar | DSmolken | Mapped, needs amping
+| 28 | Electric Guitar (clean) | 0 | Clean Electric Guitar | DSmolken | needs amping: https://drive.google.com/file/d/1yLiYUohPsSrhWqiB8xJD91H5LRw76Rxh/view?usp=sharing
 |    |                         | 1 | Chorus Guitar | | 
 |    |                         | 2 | Mid Tone Guitar | | 
 | 29 | Electric Guitar (muted) | 0 | Muted Electric Guitar | |

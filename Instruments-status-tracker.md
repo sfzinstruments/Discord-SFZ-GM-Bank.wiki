@@ -169,7 +169,8 @@
 - 008 - Room
 - 016 - Power
 - 024 - Electronic
-- 025 - TR 808
+- 025 - TR-808
+- 026 - TR-909
 - 032 - Jazz
 - 040 - Brush
 - 048 - Orchestra
@@ -187,4 +188,5 @@ Drums and Percussion samples for the Percussive bank will be assembled from many
 - Wilkinson Audio Naked Drums, China and Splash : Standard, Room and Power
 - Versilian Studios VCSL Claps, Cowbell and Vibraslap : Standard, Room and Power
 - Versilian Studios VSCO Tambourine : Standard, Room and Power
+
 ...

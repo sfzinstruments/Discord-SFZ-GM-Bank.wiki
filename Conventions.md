@@ -5,10 +5,12 @@ For each sample set, named X, create:
 * An X.sfz file using "default_path=X".  X and X.sfz will both be in the main directory (possibly "samplesets" in GitHub).
 * Each X.sfz begins with name and licensing info, e.g.:
 
+```
 // GM Clean Guitar
-// Snowkiss Guitar (TM) samples kindly provided by DSmolken
+// Snowkiss Guitar samples kindly provided by DSmolken
 // License: Creative Commons CC0
 // mapped & looped by jlearman
+```
 
 The format of these comments may vary as needed; the script won't care.
 
@@ -17,7 +19,7 @@ The SFZ file should have no <global> or <master> sections.  It should begin with
 Ideally, <group> and <region> sections are on one line, but I doubt the script will care about this.
 
 The script will be controlled by a master menu file with a format something like this:
-
+```
 # bank | prog | vol | sfzfile | gm-name | sf-name
 # where bank & prog are 1-based as per spec, but will be 0-based in the SFZ file
 0 |   1 |  0 | SalamanderGrand.sfz      | Acoustic Grand Piano          | Salamander Grand
@@ -26,7 +28,7 @@ The script will be controlled by a master menu file with a format something like
 0 |   5 |  0 | jRhodes.sfz              | Electric Piano 1              | jRhodes
 0 |  26 |  0 | jMartin.sfz              | Acoustic Guitar (steel)       | jMartin HD28
 0 |  28 |  0 | SnowkissGuitar.sfz       | Electric Guitar (clean)       | dSmolken Snowkiss Guitar
-
+```
 This will build a GM.sfz file with the following properties:
 * global_name will be set to "Discord GM" or whatever we choose
 * master_name will be set to "bank:prog - <gm-name> - <sf-name>

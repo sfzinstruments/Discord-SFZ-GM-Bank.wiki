@@ -1,4 +1,7 @@
+
 Proposed conventions for sample sets.  Conventions like these will allow a script to collect all the sample sets into a single GM sfz.  It could create two: one .wav and one .flac.  Also, we could have Aria and non-Aria versions, for portability.
+
+# Conventions for sample sets
 
 For each sample set, named X, create:
 * A folder X containing samples.  Ideally, name it to identify the source, but for mixed source, just pick a name or use the GM name.
@@ -40,4 +43,17 @@ Note that a sample set may use samples from another sample set.  For example, we
 
 The script will also build a "debug" version of GM.sfz that uses sequential program numbers, just to simplify comparing (not having to remember program numbers and scrolling from the controller keyboard's scroll wheel.)  That'll make it easier for me to compare volume and dynamics between sample sets.
 
-We can add columns to the above if we need to 
+We can add columns to the above if we need to.
+
+# Melodic Instruments: Sample filename conventions
+
+No convention established yet.  Samples imported from other sources will usually retain the original names.
+
+# Drum kits: Sample filename conventions
+
+*source*\_*instrument*\_*number*.*format*
+
+where
+* *source* identifies the sample source (e.g., erk, vs, unru)
+* *instrument* (e.g., snare, hihat, kick)
+* *number* is a number for the velocity or other purpose

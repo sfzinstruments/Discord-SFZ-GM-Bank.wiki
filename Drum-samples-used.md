@@ -1,16 +1,3 @@
-# Percussive Bank
-
-- 000 - Standard
-- 008 - Room
-- 016 - Power
-- 024 - Electronic
-- 025 - TR-808
-- 026 - TR-909
-- 032 - Jazz
-- 040 - Brush
-- 048 - Orchestra
-- 056 - SFX
-
 Drums and Percussion samples for the Percussive bank will be assembled from many different sources. The list here shows the WIP of the samples used and keep added :
 
 - Big Daddy Drums : Standard Kit

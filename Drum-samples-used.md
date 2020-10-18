@@ -5,18 +5,16 @@ Drums and Percussion samples for the Percussive bank will be assembled from many
 - NSA Custom Series, Kick & Snare : Room
 - NSA Custom Series, Tom set : Room and Power
 - VCSL Hihats : Room and Power
-- Erkan Paiste Ride : Room and Power
-- Big Daddy Drums, Crashes : Room and Power
 - Naked Drums, China & Splash : Standard, Room and Power
 - VCSL Claps, Cowbell, Vibraslap, Sticks, Bongos, Congas, Agogos, Cabasa, Whistle, Guiros, Claves, Woodblocks, Triangles, Jingle Bell & Bell Tree
 - VSCO Tambourine, Maracas & Shakers
 - Gregjazz Timbales
 - Unreal Instruments Surdo
 - Seidhe Priest : Cuica, Castanets & Metronomes
-- High Q : sampled with sforzando
+- High Q : freewavesamples.com
 - Slap : freesound.org
 - Scratches : freesound.org
-- Square Click : sampled with sforzando
+- Square Click : freewavesamples.com
 
 ### Vendor Info
 - VCSL & VSCO : Versilian Studios

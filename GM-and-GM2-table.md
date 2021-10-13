@@ -95,10 +95,10 @@ Bass:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
 | 33 | Acoustic Bass | 0 | Acoustic Bass | |
-| 34 | Electric Bass (finger) | 0 | Fingered Bass | |
+| 34 | Electric Bass (finger) | 0 | Fingered Bass | Karoryfer Killer Bass | Done
 |    |                        | 1 | Fingered Slap | |
 | 35 | Electric Bass (pick) | 0 | Picked Bass | |
-| 36 | Fretless Bass | 0 | Fretless Bass | |
+| 36 | Fretless Bass | 0 | Fretless Bass | | 
 | 37 | Slap Bass 1 | 0 | Slap Bass 1 | |
 | 38 | Slap Bass 2 | 0 | Slap Bass 2 | |
 | 39 | Synth Bass 1 | 0 | Synth Bass 1 | |

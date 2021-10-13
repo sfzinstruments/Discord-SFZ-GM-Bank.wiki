@@ -1,27 +1,43 @@
-
-Proposed conventions for sample sets.  Conventions like these will allow a script to collect all the sample sets into a single GM sfz.  It could create two: one .wav and one .flac.  Also, we could have Aria and non-Aria versions, for portability.
-
 # Conventions for sample sets
 
-For each sample set, named X, create:
-* A folder X containing samples.  Ideally, name it to identify the source, but for mixed source, just pick a name or use the GM name.
-* An X.sfz file using "default_path=X".  X and X.sfz will both be in the main directory (possibly "samplesets" in GitHub).
-* Each X.sfz begins with name and licensing info, e.g.:
+## How to contribute:
 
+* Fork this repository.  For now, we assume you know how to use GitHub.  Ask if you need help!
+* Add your samples
+  * Each sample set has a folder for samples and an sfz file, in the Melodic or Drums folder.
+  * For melodic samplesets, the .sfz file already exists (with dummy contents.)
+  * The name of the samples folder must EXACTLY match the SFZ file name, but without the '.sfz' suffix.  Create this folder and put all your samples in it.  You can have subfolders if you wish.
+* Update tools/GM-plan.txt with details for your sampleset (see below.)
+* Regenerate the main GM sfz files, running ```tools/mkgm.sh``` from the ```Discord GM``` folder.  (Optional, and currently only works if you have ```bash```.)
+* Feel free to just add samples and then get help for the rest.
+
+## Rules for SFZ files
+
+* Do *not* use these directives, which will break the script that generates the full GM sfz:
+  * ```<control>```
+  * ```default_path```
+  * ```<global>```
+  * ```<master>``` (there will be an implicit ```<master>``` at the beginning of each instrument.)
+  * ```volume=```
+  * ```#include``` (maybe later, but paths will get messed up.)
+* Put a set of header comments, like the following:
 ```
-// GM Clean Guitar
-// Snowkiss Guitar samples kindly provided by DSmolken
-// License: Creative Commons CC0
-// mapped & looped by jlearman
+// GM Grand Piano
+// Salamander Grand Piano V2
+// Author: Alexander Holm
+// Contact: axeldenstore [at] gmail [dot] com
+// License: Creative Commons CC-BY, Alexander Holm
+// Source: https://github.com/sfzinstruments/SalamanderGrandPiano
+// mapped and looped by jlearman
 ```
+* Please include a comment starting with ```// License:``` followed by a license name (e.g., CC0 or CC-BY), followed by a comma, followed by the name of the party granting the license.
+* Be sure to pitch all instruments at concert pitch (same as a piano.)  Do not shift the notes to fit on a smaller keyboard.
+* NOTE: Feel free to put any number of .sfz files in the samples folder, with no restrictions on what you're allowed to do.  These won't be used in the master GM sfz files, but may be handy for you and other users.  This is where to put any fancy features like keyswitching, and other features that require a ```<control>``` section.  These are for when using the instrument by itself rather than as part of a whole GM.  It's optional because anyone can just use the main sfz file specified above.
 
-The format of these comments may vary as needed; the script won't care.
+## tools/GM-plan.txt 
 
-The SFZ file should have no <global> or <master> sections.  It should begin with any opcodes that would normally be global or master, followed by a <control> section specifying the default path, followed by any number of <group> and <region> sections.
-
-Ideally, <group> and <region> sections are on one line, but I doubt the script will care about this.
-
-The script will be controlled by a master menu file with a format something like this:
+The script that generates the GM sfz files is controlled by a master menu file, ```tools/GM-plan.txt```.
+Here's the format:
 ```
 # bank | prog | vol | sfzfile | gm-name | sf-name
 # where bank & prog are 1-based as per spec, but will be 0-based in the SFZ file
@@ -33,21 +49,18 @@ The script will be controlled by a master menu file with a format something like
 0 |  28 |  0 | SnowkissGuitar.sfz       | Electric Guitar (clean)       | dSmolken Snowkiss Guitar
 ```
 This will build a GM.sfz file with the following properties:
-* global_name will be set to "Discord GM" or whatever we choose
-* master_name will be set to "bank:prog - <gm-name> - <sf-name>
+* global_name is be set to "Discord GM" or whatever we choose
+* master_name is be set to "bank:prog - <gm-name> - <sf-name>
+* ```vol``` is volume in dB (using the ```volume``` opcode.)  
 
-So, when using the Aria player (or any player that supports those opcodes) we will see the GM name and sample set name.  The sample set name is intended to give credit where credit is due, by using a name that can be googled to find the source for anyone who's interested.  Or something like that.
+So, when using the Aria player (or any player that supports those opcodes) we will see the GM name, and sample set name of the last-played note.  The sample set name is intended to give credit where credit is due, by using a name that can be googled to find the source for anyone who's interested.
 
 We may need to vary from this for the drum kit sample sets, as programming is trickier for those.
 Note that a sample set may use samples from another sample set.  For example, we could use Yamaha Upright samples detuned and doubled to create the Honky Tonk set.
 
-The script will also build a "debug" version of GM.sfz that uses sequential program numbers, just to simplify comparing (not having to remember program numbers and scrolling from the controller keyboard's scroll wheel.)  That'll make it easier for me to compare volume and dynamics between sample sets.
+The script can also build a "test" version of GM.sfz that uses sequential program numbers, just to simplify comparing (not having to remember program numbers and scrolling from the controller keyboard's scroll wheel.)  This makes it easier for me to compare volume and dynamics between sample sets.
 
 We can add columns to the above if we need to.
-
-# Melodic Instruments: Sample filename conventions
-
-No convention established yet.  Samples imported from other sources will usually retain the original names.
 
 # Drum kits: Sample filename conventions
 

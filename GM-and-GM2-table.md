@@ -7,7 +7,7 @@
 |   |                      | 2 | Dark Acoustic Grand | |
 | 2 | Bright Acoustic Piano | 0 | Bright Acoustic Piano  | VSCL Yamaha Upright | https://drive.google.com/file/d/1_I5YD1qfRtvsWmsUKBdhRWUUsoo89thv/view?usp=sharing
 |   |                       | 1 | Wide Bright Acoustic | |
-| 3 | Electric Grand Piano | 0 | Electric Grand Piano | GSullivan? |
+| 3 | Electric Grand Piano | 0 | Electric Grand Piano | Greg Sullivan | Greg Sullivan CP80
 |   |                      | 1 | Wide Electric Grand | |
 | 4 | Honky-tonk Piano | 0 | Honky-tonk Piano | FreePat? |
 |   |                  | 1 | Wide Honky-tonk | |
@@ -119,8 +119,8 @@ Strings (GM2: Orchestro Solo)
 | 42 | Viola | 0 | Viola
 | 43 | Cello | 0 | Cello
 | 44 | Contrabass | 0 | Contrabass
-| 45 | Tremolo Strings | 0 | Tremolo Strings
-| 46 | Pizzicato Strings | 0 | Pizzicato Strings
+| 45 | Tremolo Strings | 0 | Tremolo Strings | Versilian
+| 46 | Pizzicato Strings | 0 | Pizzicato Strings | Versilian
 | 47 | Orchestral Harp | 0 | Harp
 |    |                 | 1 | Yan Qin
 | 48 | Timpani | 0 | Timpani
@@ -244,7 +244,7 @@ Synth Effects:
 Ethnic:
 | prog | GM1 | bank | GM2 | Source | Status |
 | ---  | --- | ---  | --- | ---    | --- |
-| 105 | Sitar | 0 | Sitar
+| 105 | Sitar | 0 | Sitar | Dr. Narayan Bhagawan Raikar | Dr. Narayan Bhagawan Raikar Sitar
 |     |       | 1 | Sitar 2
 | 106 | Banjo | 0 | Banjo
 | 107 | Shamisen | 0 | Shamisen
@@ -253,7 +253,7 @@ Ethnic:
 | 109 | Kalimba | 0 | 
 | 110 | Bag pipe | 0 | Bagpipe
 | 111 | Fiddle | 0 | Fiddle
-| 112 | Shanai | 0 | Shanai
+| 112 | Shanai | 0 | Shanai | Dr. Narayan Bhagawan Raikar | Dr. Narayan Bhagawan Raikar Sanai
 
 Percussive:
 | prog | GM1 | bank | GM2 | Source | Status |

@@ -49,8 +49,8 @@ Here's the format:
 0 |  28 |  0 | SnowkissGuitar.sfz       | Electric Guitar (clean)       | dSmolken Snowkiss Guitar
 ```
 This will build a GM.sfz file with the following properties:
-* global_name is be set to "Discord GM" or whatever we choose
-* master_name is be set to "bank:prog - <gm-name> - <sf-name>
+* global_name is set to "Discord GM" or whatever we choose
+* master_name is set to "bank:prog - <gm-name> - <sf-name>
 * ```vol``` is volume in dB (using the ```volume``` opcode.)  
 
 So, when using the Aria player (or any player that supports those opcodes) we will see the GM name, and sample set name of the last-played note.  The sample set name is intended to give credit where credit is due, by using a name that can be googled to find the source for anyone who's interested.
@@ -62,7 +62,7 @@ The script can also build a "test" version of GM.sfz that uses sequential progra
 
 We can add columns to the above if we need to.
 
-# Drum kits: Sample filename conventions
+## Drum kits: Sample filename conventions
 
 *source*\_*instrument*\_*number*.*format*
 
